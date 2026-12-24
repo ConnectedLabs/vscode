@@ -1,3 +1,7 @@
+# Container execution
+
+Follow the global Container Execution and Workstation Protection policy. Never start or stop a container runtime on the user's workstation, and never run container builds, Compose projects, containerized tests or workloads on it; do not substitute another local runtime or virtualization tool. Containers run in the remote development environments, CI runners, Harness Hub environments and infrastructure this repository's contracts declare. A local client may target such a remote engine once the execution target is verified.
+
 # Image Carousel
 
 A generic workbench editor for viewing collections of images in a carousel/slideshow UI. Opens as a modal editor pane with navigation arrows, a caption, and a thumbnail strip.

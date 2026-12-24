@@ -1,3 +1,7 @@
+# Container execution
+
+Follow the global Container Execution and Workstation Protection policy. Never start or stop a container runtime on the user's workstation, and never run container builds, Compose projects, containerized tests or workloads on it; do not substitute another local runtime or virtualization tool. Containers run in the remote development environments, CI runners, Harness Hub environments and infrastructure this repository's contracts declare. A local client may target such a remote engine once the execution target is verified.
+
 # Mobile Diff Editors
 
 This document is the seed design note for the mobile file diff editor and mobile multi-file diff editor in Agent Sessions. Keep it intentionally small for now; it can grow toward a fuller user-guide shape as the implementation settles.
