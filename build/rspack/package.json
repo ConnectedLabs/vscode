@@ -15,5 +15,8 @@
   "dependencies": {
     "@vscode/component-explorer": "^0.2.1-27",
     "@vscode/component-explorer-webpack-plugin": "^0.3.1-24"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
